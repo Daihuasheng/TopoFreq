@@ -1,0 +1,17 @@
+torch~=2.3.1
+torchvision
+torchaudio
+torchmetrics
+opencv-python
+matplotlib
+einops
+scipy
+lightning
+tensorboard
+tqdm
+albumentations
+albucore==0.0.16
+pandas
+Augmentor
+Pillow
+numpy
